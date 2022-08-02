@@ -16,10 +16,10 @@ As a current user, logged-in user...
 ## Comments
 As a current user, logged-in user...
 
-C: I'd like to be able to comment on an article to share my thoughts.
-R: I would like to see what others say in response to an article.
-U: I want to be able to update a comment should I need to clarify or edit.
-D: I need to be able to delete any comments that are no longer relevant.
+* C: I'd like to be able to comment on an article to share my thoughts.
+* R: I would like to see what others say in response to an article.
+* U: I want to be able to update a comment should I need to clarify or edit.
+* D: I need to be able to delete any comments that are no longer relevant.
 
 ## Images
 As a current user, logged-in user...
