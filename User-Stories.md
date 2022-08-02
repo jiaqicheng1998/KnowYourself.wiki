@@ -21,4 +21,10 @@ R: I would like to see what others say in response to an article.
 U: I want to be able to update a comment should I need to clarify or edit.
 D: I need to be able to delete any comments that are no longer relevant.
 
-##
+## Images
+As a current user, logged-in user...
+
+C: I'd like to be able to add pictures to my article using AWS.
+R: I would like to see pictures in articles.
+U: I want to be able to update an image to my article.
+D: I need to be able to delete any images that are no longer relevant to my article.
